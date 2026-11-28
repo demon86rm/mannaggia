@@ -97,6 +97,7 @@ object Avatars {
         val beato = saint.startsWith("Beato ") || saint.startsWith("Beata ")
         if (!beato && isLegendary(context, saint)) return context.getString(if (female) R.string.cat_leggendaria else R.string.cat_leggendario)
         val base = context.getString(when {
+            Formule.plurale(saint) -> if (female) R.string.cat_sante else R.string.cat_santi
             beato && female -> R.string.cat_beata
             beato -> R.string.cat_beato
             female -> R.string.cat_santa
@@ -108,7 +109,7 @@ object Avatars {
                     .useLines { lines -> lines.map { it.trim() }.filter { it.isNotEmpty() && !it.startsWith("#") }.toSet() }
             }.getOrDefault(emptySet())
         }.also { martyrs = it }
-        return if (saint in set) context.getString(R.string.cat_martire, base) else base
+        return if (saint in set) context.getString(if (Formule.plurale(saint)) R.string.cat_martiri else R.string.cat_martire, base) else base
     }
 
     /** Card number of [saint]: 1 is the most famous (and rarest to find among the famous). */

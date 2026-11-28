@@ -49,7 +49,7 @@ object Pronuncia {
     /** The Spanish conjunction: a lowercase "y" alone between two words. */
     private val SPANISH_AND = Regex("""(?<=\p{L}) y (?=\p{L})""")
 
-    private val FEMALE_TITLE = Regex("""\b(Santa|Beata)\s""")
+    private val FEMALE_TITLE = Regex("""\b(Santa|Sante|Beata)\s""")
 
     private val ORDINALI = listOf(
         "primo", "secondo", "terzo", "quarto", "quinto", "sesto", "settimo", "ottavo", "nono", "decimo",
