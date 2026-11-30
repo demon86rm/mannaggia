@@ -65,7 +65,7 @@ object Mannaggia {
     /** A blessed rather than a saint (album filter). */
     fun isBlessed(name: String) = name.startsWith("Beato ") || name.startsWith("Beata ")
 
-    private val TITLE = Regex("""^(?:(?:San|Santo|Santa|Beato|Beata)\s+|Sant')""")
+    private val TITLE = Regex("""^(?:(?:San|Santo|Santa|Santi|Sante|Beato|Beata)\s+|Sant')""")
 
     /** The name without its title, to sort by name: "Santa Chiara d'Assisi" → "Chiara d'Assisi". */
     fun withoutTitle(name: String) = TITLE.replaceFirst(name, "")

@@ -2,6 +2,11 @@
 # aggiornamento (solo il blocco della versione installata). Aggiornare a ogni versione,
 # insieme alle note di store/listing.md.
 
+## 2.2.1
+• Coppie e gruppi di santi ora al plurale: «Santi Fermo e Rustico», «Sante Basilissa e Anastasia», «Santi Dieci martiri di Creta»
+• Le formule d'invocazione parlano al plurale: «Eclissatevi», «Stramaledette…», «Maledetti quei tardigradi dei…»
+• «I miei santi»: i nomi si leggono bene nel quadro, PNG e GIF più grandi
+
 ## 2.2.0
 • Tutti i 5420 santi ridisegnati: ritratti più grandi e dettagliati
 • Occhi e bocche animati: i santi sbattono le palpebre e cambiano espressione

@@ -12,6 +12,16 @@ package com.mannaggia.app
 object Rinominati {
 
     private val RINOMINATI = mapOf(
+        // Couples and groups take the plural title, so the formulas can speak to more than one saint
+        // (tools/genera_santi.py, PLURALI). Santa Felicita e figli stays as it was.
+        "San Callinico e compagni" to "Santi Callinico e compagni",
+        "Sant'Areta e compagni" to "Santi Areta e compagni",
+        "San Casto e Secondino" to "Santi Casto e Secondino",
+        "San Fermo e Rustico" to "Santi Fermo e Rustico",
+        "Sant'Innocenzo e Vitale" to "Santi Innocenzo e Vitale",
+        "Santa Basilissa e Anastasia" to "Sante Basilissa e Anastasia",
+        "Sant'Attinia e Greciniana" to "Sante Attinia e Greciniana",
+        "San Dieci martiri di Creta" to "Santi Dieci martiri di Creta",
         // After 2.1.2: Ageltrude, an empress, is not a saint (a wrong Wikidata entry, see EXCLUDE in
         // tools/genera_santi.py). Beato Bernardo II di Baden takes her place and her card number,
         // so whoever had her card keeps it, with its discovery date.

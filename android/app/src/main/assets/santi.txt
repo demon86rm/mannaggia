@@ -1500,7 +1500,6 @@ San Calepodio
 San Caletrico di Chartres
 San Calimero di Milano
 San Callimaco
-San Callinico e compagni
 San Callisto Caravario
 San Callisto I
 San Calminio
@@ -1540,7 +1539,6 @@ San Cassiano di Imola
 San Cassiano di Tangeri
 San Cassio
 San Cassio di Narni
-San Casto e Secondino
 San Castore di Apt
 San Castore di Karden
 San Castrese di Sessa
@@ -1777,7 +1775,6 @@ San Desiderio di Langres
 San Desiderio di Vienne
 San Diadoco di Fotice
 San Didimo il Cieco
-San Dieci martiri di Creta
 San Diego Kisai
 San Diego Oddi
 San Diego d'Acebo
@@ -1910,7 +1907,6 @@ San Feodosij Filippovič Stankevič
 San Ferdinando III di Castiglia
 San Ferdinando d'Aragona
 San Fergus il Pitto
-San Fermo e Rustico
 San Ferreolo di Besançon
 San Ferreolo di Grenoble
 San Ferreolo di Limoges
@@ -4192,7 +4188,6 @@ Sant'Arduino di Rimini
 Sant'Aredio di Gap
 Sant'Aredio di Limoges
 Sant'Areta di Cesarea
-Sant'Areta e compagni
 Sant'Ariadne
 Sant'Arialdo martire
 Sant'Arianna di Primnesso
@@ -4252,7 +4247,6 @@ Sant'Attalo di Catania
 Sant'Attico di Costantinopoli
 Sant'Attilano di Zamora
 Sant'Attilio
-Sant'Attinia e Greciniana
 Sant'Attracta
 Sant'Auberto di Avranches
 Sant'Audace
@@ -4645,7 +4639,6 @@ Sant'Innocenzo da Caltagirone
 Sant'Innocenzo dell'Immacolata
 Sant'Innocenzo di Tortona
 Sant'Innocenzo di Verona
-Sant'Innocenzo e Vitale
 Sant'Ioann Ioannovič Vostorgov
 Sant'Iosif l'Esicasta
 Sant'Ipazio
@@ -4801,7 +4794,6 @@ Santa Balbina da Roma
 Santa Barbara
 Santa Barbara Choe Yeong-i
 Santa Bartolomea Capitanio
-Santa Basilissa e Anastasia
 Santa Bassa di Edessa
 Santa Batilde
 Santa Beata di Sens
@@ -5340,6 +5332,14 @@ Santa Zenaida di Tarso
 Santa Zenobia
 Santa Zita
 Santa Zoe
+Sante Attinia e Greciniana
+Sante Basilissa e Anastasia
+Santi Areta e compagni
+Santi Callinico e compagni
+Santi Casto e Secondino
+Santi Dieci martiri di Creta
+Santi Fermo e Rustico
+Santi Innocenzo e Vitale
 Santo Scenute d'Atripe
 Santo Shenuda di Alessandria
 Santo Smbat Byurat

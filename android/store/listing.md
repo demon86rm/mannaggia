@@ -49,6 +49,12 @@ L'elenco dei santi proviene da Wikidata (CC0). I caratteri gotici sono sotto SIL
 
 Umorismo da sistemisti, senza bestemmie.
 
+## Note di rilascio 2.2.1 (max 500 caratteri)
+
+• Coppie e gruppi di santi ora al plurale: «Santi Fermo e Rustico», «Sante Basilissa e Anastasia», «Santi Dieci martiri di Creta»
+• Le formule d'invocazione parlano al plurale: «Eclissatevi», «Stramaledette…», «Maledetti quei tardigradi dei…»
+• «I miei santi»: i nomi si leggono bene nel quadro, PNG e GIF più grandi
+
 ## Note di rilascio 2.2.0 (max 500 caratteri)
 
 • Tutti i 5420 santi ridisegnati: ritratti più grandi e dettagliati

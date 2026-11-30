@@ -1491,7 +1491,7 @@ San Calepodio	neon
 San Caletrico di Chartres	smeraldo
 San Calimero di Milano	smeraldo
 San Callimaco	neon
-San Callinico e compagni	bronzo
+Santi Callinico e compagni	bronzo
 San Callisto Caravario	vaporwave
 San Callisto I	bronzo
 San Calminio	porpora
@@ -1531,7 +1531,7 @@ San Cassiano di Imola	neon
 San Cassiano di Tangeri	vaporwave
 San Cassio	neon
 San Cassio di Narni	arcobaleno
-San Casto e Secondino	porpora
+Santi Casto e Secondino	porpora
 San Castore di Apt	arcobaleno
 San Castore di Karden	porpora
 San Castrese di Sessa	palma
@@ -1764,7 +1764,7 @@ San Desiderio di Langres	bronzo
 San Desiderio di Vienne	palma
 San Diadoco di Fotice	vaporwave
 San Didimo il Cieco	neon
-San Dieci martiri di Creta	palma
+Santi Dieci martiri di Creta	palma
 San Diego Kisai	palma
 San Diego Oddi	smeraldo
 San Diego d'Acebo	neon
@@ -1897,7 +1897,7 @@ San Feodosij Filippovič Stankevič	legno
 San Ferdinando III di Castiglia	vaporwave
 San Ferdinando d'Aragona	legno
 San Fergus il Pitto	lapislazzuli
-San Fermo e Rustico	neon
+Santi Fermo e Rustico	neon
 San Ferreolo di Besançon	smeraldo
 San Ferreolo di Grenoble	bronzo
 San Ferreolo di Limoges	arcobaleno
@@ -4150,7 +4150,7 @@ Sant'Arduino di Rimini	legno
 Sant'Aredio di Gap	smeraldo
 Sant'Aredio di Limoges	legno
 Sant'Areta di Cesarea	porpora
-Sant'Areta e compagni	bronzo
+Santi Areta e compagni	bronzo
 Sant'Ariadne	porpora
 Sant'Arialdo martire	palma
 Sant'Arianna di Primnesso	porpora
@@ -4210,7 +4210,7 @@ Sant'Attalo di Catania	smeraldo
 Sant'Attico di Costantinopoli	vaporwave
 Sant'Attilano di Zamora	neon
 Sant'Attilio	legno
-Sant'Attinia e Greciniana	smeraldo
+Sante Attinia e Greciniana	smeraldo
 Sant'Attracta	vaporwave
 Sant'Auberto di Avranches	vaporwave
 Sant'Audace	porpora
@@ -4600,7 +4600,7 @@ Sant'Innocenzo da Caltagirone	lapislazzuli
 Sant'Innocenzo dell'Immacolata	smeraldo
 Sant'Innocenzo di Tortona	smeraldo
 Sant'Innocenzo di Verona	porpora
-Sant'Innocenzo e Vitale	neon
+Santi Innocenzo e Vitale	neon
 Sant'Ioann Ioannovič Vostorgov	palma
 Sant'Iosif l'Esicasta	bronzo
 Sant'Ipazio	neon
@@ -4756,7 +4756,7 @@ Santa Balbina da Roma	porpora
 Santa Barbara	palma
 Santa Barbara Choe Yeong-i	palma
 Santa Bartolomea Capitanio	vaporwave
-Santa Basilissa e Anastasia	neon
+Sante Basilissa e Anastasia	neon
 Santa Bassa di Edessa	smeraldo
 Santa Batilde	neon
 Santa Beata di Sens	legno

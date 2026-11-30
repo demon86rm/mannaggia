@@ -1439,7 +1439,7 @@ Sant'Annibale Maria Di Francia
 Sant'Anselmo di Nonantola
 Sant'Apollinare Claudio
 Sant'Arbogaste di Strasburgo
-Sant'Areta e compagni
+Santi Areta e compagni
 Sant'Ashkhen
 Sant'Asincrito di Ircania
 Sant'Auberto di Avranches
@@ -1775,7 +1775,7 @@ Sant'Ieroteo il Tesmoteta
 Sant'Ilarione il Georgiano
 Sant'Ingrid Elofsdotter
 Santa Bartolomea Capitanio
-Santa Basilissa e Anastasia
+Sante Basilissa e Anastasia
 Santa Bonifacia Rodríguez Castro
 Santa Firmina di Amelia
 Santa Germana Cousin
@@ -3360,7 +3360,7 @@ San Dunaut Bwr
 San Fedele di Como
 San Fedlimino di Kilmore
 San Felice di Thibiuca
-San Fermo e Rustico
+Santi Fermo e Rustico
 San Ferreolo di Vienne
 San Flavio di Rouen
 San Florenzio di Orange
@@ -3931,7 +3931,7 @@ San Damiano d'Africa
 San Davino Armeno
 San Desiderato di Besançon
 San Desiderato di Verdun
-San Dieci martiri di Creta
+Santi Dieci martiri di Creta
 San Dionigi di Augusta
 San Dionigi di Vienne
 San Donato da Ripacandida
@@ -4422,7 +4422,7 @@ Sant'Illidio di Clermont
 Sant'Imerio
 Sant'Imerio di Bosto
 Sant'Innocenzo di Verona
-Sant'Innocenzo e Vitale
+Santi Innocenzo e Vitale
 Sant'Isacco di Monteluco
 Sant'Ismeria
 Sant'Odrada van Balen
@@ -4568,7 +4568,7 @@ San Capitone
 San Caro di Malcesine
 San Carpoforo
 San Cassio
-San Casto e Secondino
+Santi Casto e Secondino
 San Ceatta
 San Cipriano di Brescia
 San Cipriano di Calamizzi
@@ -4996,7 +4996,7 @@ San Bonaventure Tolomei
 San Budoc de Vannes
 San Cadfarch
 San Callimaco
-San Callinico e compagni
+Santi Callinico e compagni
 San Calupan
 San Cathen
 San Celso di Vercelli
@@ -5178,7 +5178,7 @@ Sant'Aristone di Campania
 Sant'Arnolfo di Toul
 Sant'Arnoul de Mouzon
 Sant'Attalo di Catania
-Sant'Attinia e Greciniana
+Sante Attinia e Greciniana
 Sant'Audace
 Sant'Aude de Paris
 Sant'Augusto di Nicomedia

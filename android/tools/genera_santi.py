@@ -122,6 +122,21 @@ def fetch(query=QUERY):
         return json.load(resp)["results"]["bindings"]
 
 
+# Voci che sono piu' santi (coppie, gruppi): Wikidata ha un solo elemento, il titolo va al plurale
+# ("Santi", "Sante"). Le formule le riconoscono dal titolo (Formule.kt). Santa Felicita e figli resta
+# al singolare, per scelta.
+PLURALI = {
+    "San Callinico e compagni": "Santi Callinico e compagni",
+    "Sant'Areta e compagni": "Santi Areta e compagni",
+    "San Casto e Secondino": "Santi Casto e Secondino",
+    "San Fermo e Rustico": "Santi Fermo e Rustico",
+    "Sant'Innocenzo e Vitale": "Santi Innocenzo e Vitale",
+    "Santa Basilissa e Anastasia": "Sante Basilissa e Anastasia",
+    "Sant'Attinia e Greciniana": "Sante Attinia e Greciniana",
+    "San Dieci martiri di Creta": "Santi Dieci martiri di Creta",
+}
+
+
 def saint_title(name, female):
     if female:
         return "Sant'" if name[0] in "AEIOUÀÈÉÌÒÙ" else "Santa "
@@ -182,7 +197,8 @@ def display_name(p):
         title = saint_title(name, p["female"])
     else:
         title = "Beata " if p["female"] else "Beato "
-    return title + name
+    name = title + name
+    return PLURALI.get(name, name)
 
 
 def write_feasts(path, only_path):
@@ -286,6 +302,9 @@ def retitle(path):
     for line in open(path, encoding="utf-8"):
         old = line.strip()
         if not old or old.startswith("#"):
+            continue
+        if old in PLURALI.values():
+            names.add(old)
             continue
         m = re.match(r"^(Sant'|Santo|Santa|San|Beato|Beata) ?(.*)$", old)
         title, label = m.group(1), m.group(2)

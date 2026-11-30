@@ -114,6 +114,9 @@ Cambialo da «Ordina e filtra».</string>
     <string name="cat_beato">Beato</string>
     <string name="cat_beata">Beata</string>
     <string name="cat_martire">%1$s martire</string>
+    <string name="cat_santi">Santi</string>
+    <string name="cat_sante">Sante</string>
+    <string name="cat_martiri">%1$s martiri</string>
     <string name="cat_leggendario">Santo leggendario</string>
     <string name="cat_leggendaria">Santa leggendaria</string>
     <string name="cat_speciale">Figurina speciale</string>
